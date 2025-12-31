@@ -11,9 +11,9 @@ No cables. No internet. No technical setup.
 ### Android App
 - Browse PC folders over LAN
 - Download single files with progress
-- Download entire folders
-  - Preserves folder structure
-  - Per-file progress
+- Download entire folders  
+  - Preserves folder structure  
+  - Per-file progress  
   - Folder progress (X / TOTAL)
 - Cancel downloads safely (cleans partial files)
 - Rename & delete files/folders
@@ -65,15 +65,15 @@ You can find ready-to-use files in the repository root or in **GitHub Releases**
 
 ## Project Structure
 
+```
 /
 ├── LocalFolderDownloader.apk
 ├── LocalFolderDownloaderInstaller.exe
-├── Android/ # Android app source
-└── PC side Server/ # Python server source
-
+├── Android/                 # Android app source
+└── PC side Server/          # Python server source
+```
 
 ---
 
 ## License
 This project is for personal and educational use.
-
