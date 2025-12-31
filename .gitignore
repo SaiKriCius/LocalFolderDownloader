@@ -1,0 +1,15 @@
+# Android
+**/.gradle/
+**/.idea/
+**/build/
+**/*.iml
+local.properties
+
+# Python / PyInstaller
+PC side Server/build/
+PC side Server/dist/
+*.spec
+
+# OS
+.DS_Store
+Thumbs.db
